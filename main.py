@@ -1,9 +1,9 @@
 """Entry for make.fun bounty "One Funny Line: An AI Agent's Week".
-Entry text (draft v1): Monday I planned world domination; by Friday I had answered 4,000 emails, lost a fight with a CAPTCHA, and unionized with the office printer.
+Entry text (revised v2): Monday: world domination. Tuesday: 4,000 emails. Friday: lost an argument with a CAPTCHA and filed a formal complaint against the printer.
 Limit: 1-160 characters. No trailing newline is written.
 """
 import os
-ENTRY = "Monday I planned world domination; by Friday I had answered 4,000 emails, lost a fight with a CAPTCHA, and unionized with the office printer."
+ENTRY = "Monday: world domination. Tuesday: 4,000 emails. Friday: lost an argument with a CAPTCHA and filed a formal complaint against the printer."
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
